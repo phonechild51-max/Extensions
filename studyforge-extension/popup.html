@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyForge Timer</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div id="popup-root">
+    <!-- Header -->
+    <header class="popup-header">
+      <span class="popup-logo">
+        <span class="popup-logo__icon"></span>
+        <span class="popup-logo__text">STUDYFORGE</span>
+      </span>
+      <button id="btn-history" class="btn-icon" title="Session History">
+      </button>
+    </header>
+
+    <!-- Phase containers (only one visible at a time) -->
+    <div id="phase-setup"      class="phase-container"></div>
+    <div id="phase-active"     class="phase-container phase-container--hidden"></div>
+    <div id="phase-completion" class="phase-container phase-container--hidden"></div>
+    <div id="phase-history"    class="phase-container phase-container--hidden"></div>
+  </div>
+
+  <script src="icons.js"></script>
+  <script src="storage.js"></script>
+  <script src="timer-engine.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
